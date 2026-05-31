@@ -1011,6 +1011,4 @@ def backup_db(db_type):
     return redirect('/admin/panel')
 
 if __name__ == '__main__':
-    # تنظیم پورت هوشمند برای سرورهای ابری
-    port = int(os.environ.get("PORT", 5050))
-    app.run(host='0.0.0.0', port=port, debug=False)
+    app.run(host='0.0.0.0', port=8080, debug=False)
